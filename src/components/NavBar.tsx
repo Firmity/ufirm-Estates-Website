@@ -7,6 +7,7 @@ import { Menu, MenuItem } from "./ui/NavBar";
 import { NavButton } from "./ui/NavButton";
 import { cn } from "@/utils/cn";
 import { useLoginDialog } from "./LoginDialogContext";
+import { CLIENT_LOGIN_URL } from "@/lib/loginLinks";
 import { Compass } from "lucide-react";
 import {
     Menu as MenuIcon,
@@ -108,7 +109,7 @@ export function NavBar() {
 
     // Matches desktop LoginDialog icons: Building2, User, Briefcase
     const mobileLoginLinks = [
-        { label: "Client Login", href: "https://account.ufirm.in/Account/Login", icon: Building2 },
+        { label: "Client Login", href: CLIENT_LOGIN_URL, icon: Building2 },
         { label: "Employee Login", href: "https://admin.urest.in:8084/", icon: User },
         { label: "Facility Manager Login", href: "https://account.ufirm.in/Account/Login", icon: Briefcase },
         { label: "Track Complaints", href: "https://admin.urest.in:8092/", icon: Compass }, // Added to mobile menu
@@ -128,7 +129,7 @@ export function NavBar() {
                         // (py-2 + text-sm ≈ 36px) so the top of the logo
                         // lines up with the top of that button.
                         <div className="h-9 w-auto flex items-center overflow-hidden">
-                            <Image
+                            <Image unoptimized
                                 src="/logos/Ufirm Logo Trimmed.png"
                                 alt="UFirm Estates"
                                 width={100}

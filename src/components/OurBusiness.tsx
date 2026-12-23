@@ -85,6 +85,7 @@ const OurBusiness = () => {
                     src={fullCards[0].image}
                     alt={fullCards[0].name}
                     fill
+                    sizes="(max-width: 1024px) 50vw, 400px"
                     className="object-cover object-center rounded-lg"
                   />
                 </div>
@@ -136,6 +137,7 @@ const OurBusiness = () => {
                     src={fullCards[1].image}
                     alt={fullCards[1].name}
                     fill
+                    sizes="(max-width: 1024px) 50vw, 400px"
                     className="object-cover object-center rounded-lg"
                   />
                 </div>
@@ -190,6 +192,7 @@ const OurBusiness = () => {
                         src={halfCards[0].image}
                         alt={halfCards[0].name}
                         fill
+                        sizes="(max-width: 1024px) 50vw, 160px"
                         className="object-cover object-center rounded-lg"
                       />
                     </div>
@@ -243,6 +246,7 @@ const OurBusiness = () => {
                         src={halfCards[1].image}
                         alt={halfCards[1].name}
                         fill
+                        sizes="(max-width: 1024px) 50vw, 160px"
                         className="object-cover object-center rounded-lg"
                       />
                     </div>

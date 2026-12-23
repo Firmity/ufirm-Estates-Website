@@ -348,7 +348,7 @@ const Footer = () => {
                 <div className="max-w-[1440px] mx-auto px-6 sm:px-12 md:px-16 lg:px-24 flex flex-col md:flex-row justify-between items-center gap-8">
                     <div className="flex items-center gap-5 flex-shrink-0">
                         <div className="h-10 w-auto flex items-center overflow-hidden">
-                            <Image
+                            <Image unoptimized
                                 src="/logos/Ufirm Logo Trimmed.png"
                                 alt="UFIRM ESTATES"
                                 width={100}

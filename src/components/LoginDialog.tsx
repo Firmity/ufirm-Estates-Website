@@ -3,6 +3,7 @@
 import React from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLoginDialog } from "@/components/LoginDialogContext";
+import { CLIENT_LOGIN_URL } from "@/lib/loginLinks";
 import Link from "next/link";
 import { Building2, User, Briefcase } from "lucide-react";
 
@@ -13,7 +14,7 @@ export function LoginDialog() {
     {
       icon: Building2,
       label: "Client Login",
-      href: "https://account.ufirm.in/Account/Login",
+      href: CLIENT_LOGIN_URL,
     },
     {
       icon: User,

@@ -17,7 +17,7 @@ export default function FacilityManagement() {
       <div className="absolute top-1 left-0 w-full z-50">
         <div className="flex items-center justify-between px-4 mt-1">
           <Link href="/">
-            <Image
+            <Image unoptimized
               className="dark:invert mt-9"
               src={"/UFIRM ESTATES LOGO.webp"}
               alt={"UFIRM ESTATES LOGO"}

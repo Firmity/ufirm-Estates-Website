@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import Link from "next/link";
+import { CLIENT_LOGIN_URL } from "@/lib/loginLinks";
 import { X as CloseIcon, Menu as MenuIcon, ChevronRight } from "lucide-react";
 
 export const HamburgerMenu = () => {
@@ -59,7 +60,7 @@ export const HamburgerMenu = () => {
               >
                 <div className="ml-4 space-y-2 mt-2">
                   <Link
-                    href="https://account.ufirm.in/Account/Login"
+                    href={CLIENT_LOGIN_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block py-1 text-sm text-gray-300 hover:text-white"

@@ -442,7 +442,7 @@ export function CareersPageClient() {
           stays legible without covering the people in the photo. */}
       <div className="relative h-[36vh] sm:h-[42vh] min-h-[280px] overflow-hidden">
         <Image
-          src="/Banners/careers.png"
+          src="/Banners/careers.webp"
           alt="UFirm team at work"
           fill
           priority

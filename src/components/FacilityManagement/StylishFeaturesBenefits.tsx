@@ -28,7 +28,7 @@ const FeatureItem: React.FC<FeatureItemProps> = ({
                transition-all duration-300"
   >
     <div className="flex-shrink-0 w-16 h-16 relative rounded-lg overflow-hidden border border-gray-200 shadow-md">
-      <Image src={imgSrc} alt={imgAlt} fill className="object-cover" />
+      <Image src={imgSrc} alt={imgAlt} fill sizes="64px" className="object-cover" />
     </div>
     <div>
       <h4 className="text-lg font-bold text-gray-900 dark:text-white mb-1">

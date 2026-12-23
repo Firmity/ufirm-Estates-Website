@@ -49,7 +49,7 @@
 //         <div className="absolute top-1 left-0 w-full z-50">
 //           <div className="flex items-center justify-between px-4 mt-1">
 //             <Link href="/">
-//               <Image className="dark:invert mt-9"
+//               <Image unoptimized className="dark:invert mt-9"
 //                 src={"/UFIRM ESTATES LOGO.webp"} alt={"UFIRM ESTATES LOGO"} width={100} height={100} />
 //             </Link>
 //             <div className="block lg:hidden">
@@ -168,7 +168,7 @@ export default function DotNetServicesPage() {
       <header className="fixed top-0 left-0 w-full z-40 pointer-events-none">
         <div className="flex items-center justify-between px-4 sm:px-6 pt-3 pb-2">
           <Link href="/" className="pointer-events-auto relative z-40">
-            <Image
+            <Image unoptimized
               className="dark:invert mt-2"
               src="/UFIRM ESTATES LOGO.webp"
               alt="UFIRM Estates Logo"

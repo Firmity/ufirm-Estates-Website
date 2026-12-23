@@ -11,7 +11,7 @@
 //             <div className="absolute top-1 left-0 w-full z-50">
 //                 <div className="flex items-center justify-between px-4 mt-1">
 //                     <Link href="/">
-//                         <Image className="dark:invert mt-9"
+//                         <Image unoptimized className="dark:invert mt-9"
 //                             src={"/UFIRM ESTATES LOGO.webp"} alt={"UFIRM ESTATES LOGO"} width={100} height={100} />
 //                     </Link>
 //                     <div className="block lg:hidden">
